@@ -8,7 +8,7 @@
 
 Ordered lists, keyed maps and pagination objects with iterable, array-access and JSON support.
 
-[Documentation](https://raxos.dev/collection/) | [Packagist](https://packagist.org/packages/raxos/collection) | [Raxos](https://github.com/basmilius/raxos)
+[Documentation](https://raxos.dev/collection/) | [Packagist](https://packagist.org/packages/raxos/collection) | [Raxos](https://github.com/RaxosPHP/workspace)
 
 - Mutable and read-only lists and maps.
 - Validated string, integer and number lists.
@@ -59,13 +59,13 @@ Transformations leave the original collection intact. In 3.2, projections such a
 Run this library's Pest suite from the Raxos workspace:
 
 ```sh
-git clone --recurse-submodules https://github.com/basmilius/raxos.git
+git clone --recurse-submodules https://github.com/RaxosPHP/workspace.git
 cd raxos
 composer install
 vendor/bin/pest --testsuite=collection
 ```
 
-See [Testing Raxos](https://github.com/basmilius/raxos/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
+See [Testing Raxos](https://github.com/RaxosPHP/workspace/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
 
 ## License
 
